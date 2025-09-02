@@ -1,0 +1,10 @@
+Inception, 7PM, 50
+Interstellar, 9PM, 40
+Oppenheimer, 6PM, 30
+The Dark Knight, 8PM, 45
+Dangal, 6PM, 60
+3 Idiots, 9PM, 55
+RRR, 7PM, 70
+KGF Chapter 2, 10PM,65
+Bahubali 2, 8PM, 50
+Avengers Endgame, 6PM, 80
